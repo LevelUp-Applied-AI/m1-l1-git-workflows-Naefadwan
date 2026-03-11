@@ -26,8 +26,8 @@ A reproducible environment ensures that all required dependencies are installed 
 
 ```bash
 # Clone the repo
-git clone [FILL IN: your repo URL]
-cd [FILL IN: repo name]
+git clone https://github.com/LevelUp-Applied-AI/m1-d1-git-workflows-Naefadwan
+cd m1-d1-git-workflows-Naefadwan
 
 # Create and activate venv
 python -m venv .venv
